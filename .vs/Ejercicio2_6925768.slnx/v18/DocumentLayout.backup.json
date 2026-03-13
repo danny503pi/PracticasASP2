@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio2_6925768\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A9EF4E37-82DB-495A-A1CB-81DFA410B23A}|Ejercicio2_6925768\\Ejercicio2_6925768.csproj|c:\\users\\danny\\desktop\\3 tercer a\u00F1o\\arcides gang\\practica 3\\asp.net\\ejercicio2_6925768\\ejercicio2_6925768\\enterproductquery.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9EF4E37-82DB-495A-A1CB-81DFA410B23A}|Ejercicio2_6925768\\Ejercicio2_6925768.csproj|solutionrelative:ejercicio2_6925768\\enterproductquery.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9EF4E37-82DB-495A-A1CB-81DFA410B23A}|Ejercicio2_6925768\\Ejercicio2_6925768.csproj|C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio2_6925768\\ejercicio2_6925768\\productconfirmquery.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9EF4E37-82DB-495A-A1CB-81DFA410B23A}|Ejercicio2_6925768\\Ejercicio2_6925768.csproj|solutionrelative:ejercicio2_6925768\\productconfirmquery.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9EF4E37-82DB-495A-A1CB-81DFA410B23A}|Ejercicio2_6925768\\Ejercicio2_6925768.csproj|C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio2_6925768\\ejercicio2_6925768\\productconfirmquery.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A9EF4E37-82DB-495A-A1CB-81DFA410B23A}|Ejercicio2_6925768\\Ejercicio2_6925768.csproj|solutionrelative:ejercicio2_6925768\\productconfirmquery.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9EF4E37-82DB-495A-A1CB-81DFA410B23A}|Ejercicio2_6925768\\Ejercicio2_6925768.csproj|C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio2_6925768\\ejercicio2_6925768\\enterproductquery.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A9EF4E37-82DB-495A-A1CB-81DFA410B23A}|Ejercicio2_6925768\\Ejercicio2_6925768.csproj|solutionrelative:ejercicio2_6925768\\enterproductquery.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductConfirmQuery.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio2_6925768\\Ejercicio2_6925768\\ProductConfirmQuery.aspx.cs",
+              "RelativeDocumentMoniker": "Ejercicio2_6925768\\ProductConfirmQuery.aspx.cs",
+              "ToolTip": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio2_6925768\\Ejercicio2_6925768\\ProductConfirmQuery.aspx.cs",
+              "RelativeToolTip": "Ejercicio2_6925768\\ProductConfirmQuery.aspx.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T02:00:58.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductConfirmQuery.aspx",
+              "DocumentMoniker": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio2_6925768\\Ejercicio2_6925768\\ProductConfirmQuery.aspx",
+              "RelativeDocumentMoniker": "Ejercicio2_6925768\\ProductConfirmQuery.aspx",
+              "ToolTip": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio2_6925768\\Ejercicio2_6925768\\ProductConfirmQuery.aspx",
+              "RelativeToolTip": "Ejercicio2_6925768\\ProductConfirmQuery.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-13T01:42:35.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EnterProductQuery.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio2_6925768\\Ejercicio2_6925768\\EnterProductQuery.aspx.cs",
+              "RelativeDocumentMoniker": "Ejercicio2_6925768\\EnterProductQuery.aspx.cs",
+              "ToolTip": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio2_6925768\\Ejercicio2_6925768\\EnterProductQuery.aspx.cs",
+              "RelativeToolTip": "Ejercicio2_6925768\\EnterProductQuery.aspx.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAYwBQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T01:40:33.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EnterProductQuery.aspx",
+              "DocumentMoniker": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio2_6925768\\Ejercicio2_6925768\\EnterProductQuery.aspx",
+              "RelativeDocumentMoniker": "Ejercicio2_6925768\\EnterProductQuery.aspx",
+              "ToolTip": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Arcides Gang\\Practica 3\\ASP.NET\\Ejercicio2_6925768\\Ejercicio2_6925768\\EnterProductQuery.aspx",
+              "RelativeToolTip": "Ejercicio2_6925768\\EnterProductQuery.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-03-13T01:39:32.493Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
